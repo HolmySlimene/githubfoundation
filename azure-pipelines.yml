@@ -1,0 +1,9 @@
+trigger:
+  - main   # Déclenche le pipeline à chaque push sur main
+
+pool:
+  vmImage: 'ubuntu-latest'   # Agent hébergé par Microsoft
+
+steps:
+  - script: echo "Hello, Azure DevOps Pipeline is working!"
+    displayName: 'Run a simple script'
